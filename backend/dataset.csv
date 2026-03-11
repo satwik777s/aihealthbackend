@@ -1,0 +1,22 @@
+disease,fever,cough,headache,fatigue,nausea,vomiting,stomach_pain,joint_pain,chills,runny_nose,sore_throat,muscle_pain,rash,dizziness,shortness_of_breath
+Common Cold,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0
+Common Cold,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0
+Common Cold,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0
+Viral Fever,1,1,1,1,0,0,0,1,1,0,0,1,0,0,0
+Viral Fever,1,0,1,1,1,0,0,1,1,0,0,1,0,1,0
+Viral Fever,1,1,0,1,0,0,0,1,1,0,0,1,0,0,0
+Migraine,0,0,1,1,1,1,0,0,0,0,0,0,0,1,0
+Migraine,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0
+Migraine,0,0,1,1,0,1,0,0,0,0,0,0,0,1,0
+Dengue,1,0,1,1,1,1,0,1,1,0,0,1,1,0,0
+Dengue,1,0,1,1,0,1,0,1,1,0,0,1,1,0,0
+Dengue,1,0,1,1,1,0,0,1,1,0,0,1,1,0,0
+Typhoid,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Typhoid,1,0,1,1,1,0,1,0,1,0,0,0,0,0,0
+Typhoid,1,0,1,1,0,1,1,0,1,0,0,0,0,0,0
+Food Poisoning,0,0,0,1,1,1,1,0,0,0,0,0,0,1,0
+Food Poisoning,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0
+Food Poisoning,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+COVID-19,1,1,1,1,0,0,0,0,1,0,1,1,0,0,1
+COVID-19,1,1,0,1,0,0,0,0,1,0,1,1,0,0,1
+COVID-19,1,1,1,1,0,0,0,0,1,0,1,0,0,0,1
